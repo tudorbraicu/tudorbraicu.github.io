@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tudor Braicu</title>
+  <meta name="description" content="Tudor Braicu — Cornell CS undergraduate. Automata learning, formal methods, machine learning.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hero-band">
+    <header class="hero">
+      <img class="avatar" src="assets/tudor_braicu_portrait.jpg" alt="Tudor Braicu">
+      <div class="hero-text">
+        <h1>Tudor Braicu</h1>
+        <p class="bio">
+          I'm an undergraduate studying Computer Science at Cornell, where I'm
+          advised by <a href="https://www.cs.cornell.edu/~kilian/">Prof. Kilian Weinberger</a>
+          and <a href="https://www.cs.cornell.edu/~jnfoster/">Prof. Nate Foster</a>.
+        </p>
+        <p class="bio">
+          My research interests are broadly in <strong>machine learning and robotics</strong>,
+          with a particular focus on agentic systems and reinforcement learning.
+        </p>
+        <nav class="links">
+          <a href="mailto:tb574@cornell.edu">Email</a> ·
+          <a href="https://github.com/tudorbraicu">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/tudor-braicu/">LinkedIn</a> ·
+          <a href="assets/cv.pdf">CV</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <nav class="filters" id="filters">
+    <button class="filter is-active" data-filter="all">All</button>
+    <button class="filter" data-filter="publications">Publications</button>
+    <button class="filter" data-filter="projects">Projects</button>
+    <button class="filter" data-filter="service">Academic Service</button>
+    <button class="filter" data-filter="teaching">Teaching</button>
+  </nav>
+
+  <main class="feed" id="feed">
+
+    <article class="entry" data-categories="publications">
+      <h3>The Simulator's Blueprint: Automata Learning from Cybersecurity Logs</h3>
+      <p>Tudor Braicu, Benjamin Ylvisaker, Nicolas Espinosa-Dice, Yiding Chen, Yiyi Zhang, Nate Foster, Hossein Hojjat.</p>
+      <p class="entry-links">
+        <a href="#">PDF</a> ·
+        <a href="https://conferences.i-cav.org/2026/">Conference page</a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="projects">
+      <h3>BabyCyborg (2025)</h3>
+      <p>
+        A small, YAML-driven cybersecurity simulator that models red attacker /
+        blue defender interactions over a network of hosts as communicating
+        finite-state automata.
+      </p>
+      <p class="entry-links">
+        <a class="code-link" href="https://github.com/tudorbraicu/BabyCyborg" aria-label="Code repository" title="Code"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="projects">
+      <h3>Optimizer Race (2026)</h3>
+      <p>
+        An interactive in-browser visualizer that races six gradient-based
+        optimizers (GD, SGD, Momentum, Adagrad, RMSProp, Adam) across a variety
+        of 2-D loss surfaces.
+      </p>
+      <p class="entry-links">
+        <a href="https://tudorbraicu.github.io/optimizer-race/">Live demo</a> ·
+        <a class="code-link" href="https://github.com/tudorbraicu/optimizer-race" aria-label="Code repository" title="Code"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="projects">
+      <h3>Behavior Cloning for Autonomous Driving in CARLA: Robustness Under Distribution Shift (2026)</h3>
+      <p>
+        Trained behavior-cloning policies for autonomous driving in the CARLA
+        simulator and evaluated their robustness when test-time conditions
+        diverge from the training distribution.
+      </p>
+      <p class="entry-links">
+        <a class="code-link" href="https://github.com/JuliusSamwer/cs4756_final_proj" aria-label="Code repository" title="Code"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="projects">
+      <h3>Cold Diffusion: Deblurring without Noise (2026)</h3>
+      <p>
+        Reimplemented Cold Diffusion [Bansal et al., 2022], which generalizes
+        diffusion models by replacing Gaussian noise with deterministic image
+        degradations such as blur.
+      </p>
+      <p class="entry-links">
+        <a class="code-link" href="https://github.com/NickyJosephson/cs4782-final-project" aria-label="Code repository" title="Code"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="service">
+      <h3>Artifact Evaluation Committee, TACAS 2025</h3>
+      <p>Reviewed and reproduced artifacts submitted to TACAS 2025.</p>
+      <p class="entry-links">
+        <a href="https://etaps.org/2025/conferences/tacas/">Conference page</a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="teaching">
+      <h3>CS 4750: Foundations of Robotics (Fall 2026)</h3>
+      <p>Teaching Assistant for an undergraduate course covering robot kinematics, state estimation, motion planning, and controls.</p>
+      <p class="entry-links">
+        <a href="https://www.cs.cornell.edu/courses/cs5750/2025fa/">Course</a>
+      </p>
+    </article>
+
+    <article class="entry" data-categories="teaching">
+      <h3>CS 1700: Understanding Artificial Intelligence (Spring 2026)</h3>
+      <p>Teaching Assistant for an introductory course on the core ideas behind modern AI — machine learning, neural networks, computer vision, NLP, robotics — and their societal implications.</p>
+      <p class="entry-links">
+        <a href="https://classes.cornell.edu/browse/roster/SP26/class/CS/1700">Course</a>
+      </p>
+    </article>
+
+  </main>
+
+  <footer>
+    <p class="footer-note">Last updated May 2026.</p>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter');
+      const entries = document.querySelectorAll('#feed .entry');
+
+      function apply(filter) {
+        entries.forEach(el => {
+          const cats = (el.dataset.categories || '').split(/\s+/);
+          const show = filter === 'all' || cats.includes(filter);
+          el.style.display = show ? '' : 'none';
+        });
+        buttons.forEach(b => b.classList.toggle('is-active', b.dataset.filter === filter));
+      }
+
+      buttons.forEach(b => b.addEventListener('click', () => apply(b.dataset.filter)));
+      apply('all');
+    })();
+  </script>
+
+</body>
+</html>
